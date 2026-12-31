@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Cellar Grind",
+  "short_name": "Cellar Grind",
+  "description": "Fight monsters floor by floor, upgrade your knight and beat the champions.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#0e0b16",
+  "theme_color": "#0e0b16",
+  "lang": "en",
+  "categories": ["games"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
